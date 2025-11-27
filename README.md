@@ -1,6 +1,6 @@
 # Atividade avaliativa do curso de Engenharia de Software, materia: Programação: Python
 ## Projeto Play Toy
- O projeto é um gerenciador de estoque de uma loja de brinquedos infatis, que procura vender a um publico infanto juvenil.Tem como principais funções para o funcionamento do sistema: 
+ O projeto é um gerenciador de estoquex'a loja de brinquedos infatis, que procura vender a um publico infanto juvenil.Tem como principais funções para o funcionamento do sistema: 
 - Cadastrar Brinquedos
 - Listar Brinquedos cadastrados
 - Atualizar informações sobre brinquedo
@@ -33,4 +33,6 @@ Para uma vizualização melhor nosso cliente tem como opção tanto a versão pe
 - Relatorios
 - Buscar
 - Sair
-<p>Cada uma delas seguindo a mesma logica das funções principais do sistema, podendo ser navegada pelo menu a esquerda </p>
+<p>Cada uma delas seguindo a mesma logica das funções principais do sistema, podendo ser navegada pelo menu a esquerda.
+</p>
+Para acessar a versão de navegador <a href="https://programas-python-rm6bgjyvbjgbcgxp98fybr.streamlit.app"> clique aqui</a>
